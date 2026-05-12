@@ -1,0 +1,21 @@
+{
+    "ROS2.distro": "jazzy",
+    "python.autoComplete.extraPaths": [
+        "/home/js/self_ws/install/my_first_package/lib/python3.12/site-packages",
+        "/opt/ros/jazzy/lib/python3.12/site-packages",
+        "/home/js/pinky/install/pinky_simple_navigator/lib/python3.12/site-packages",
+        "/home/js/pinky/install/pinky_led/lib/python3.12/site-packages",
+        "/home/js/pinky/install/pinky_interfaces/lib/python3.12/site-packages",
+        "/home/js/pinky/install/pinky_emotion/lib/python3.12/site-packages",
+        "/home/js/pinky/install/pinky_bringup/lib/python3.12/site-packages"
+    ],
+    "python.analysis.extraPaths": [
+        "/home/js/self_ws/install/my_first_package/lib/python3.12/site-packages",
+        "/opt/ros/jazzy/lib/python3.12/site-packages",
+        "/home/js/pinky/install/pinky_simple_navigator/lib/python3.12/site-packages",
+        "/home/js/pinky/install/pinky_led/lib/python3.12/site-packages",
+        "/home/js/pinky/install/pinky_interfaces/lib/python3.12/site-packages",
+        "/home/js/pinky/install/pinky_emotion/lib/python3.12/site-packages",
+        "/home/js/pinky/install/pinky_bringup/lib/python3.12/site-packages"
+    ]
+}

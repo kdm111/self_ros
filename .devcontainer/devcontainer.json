@@ -1,0 +1,28 @@
+{
+  "name": "ROS2 Jazzy SELF STUDY Environment",
+  "image": "osrf/ros:jazzy-desktop",
+  "runArgs": [
+    "--net=host",
+    "--gpus=all",
+    "-v", "/tmp/.X11-unix:/tmp/.X11-unix:rw"
+  ],
+  "containerEnv": {
+    "DISPLAY": "${localEnv:DISPLAY}",
+    "QT_X11_NO_MITSHM": "1",
+    "NVIDIA_VISIBLE_DEVICES": "all",
+    "NVIDIA_DRIVER_CAPABILITIES": "all",
+    "ROS_DOMAIN_ID": "10",
+    "ROS_LOCALHOST_ONLY": "0"
+  },
+  "postCreateCommand": "echo 'source /opt/ros/jazzy/setup.bash' >> ~/.bashrc && echo 'source /workspaces/self_ws/my_aliases.sh' >> ~/.bashrc && apt update",
+  "customizations": {
+    "vscode": {
+      "extensions": [
+        "ms-iot.vscode-ros",
+        "ms-python.python",
+        "ms-vscode.cpptools"
+      ]
+    }
+  },
+  "remoteUser": "root"
+}
