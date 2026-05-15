@@ -295,3 +295,7 @@ AMENT_IGNORE
 .ionide
 
 # End of https://www.toptal.com/developers/gitignore/api/ros2,ros,python,macos,visualstudiocode.vscode/
+
+devcontainer.json
+.vscode/
+*.mcap

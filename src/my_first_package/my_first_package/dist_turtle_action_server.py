@@ -42,6 +42,8 @@ class DistTurtleServer(Node):
             "dist_turtle",
             self.execute_callback
         )
+
+        self.get_logger().info('Dist turtle action server is started')
     
     # 두 위치 사이의 유클리드 거리 계산 (math.sqrt)
     def calc_diff_pose(self):
